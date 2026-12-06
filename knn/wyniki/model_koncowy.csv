@@ -1,0 +1,2 @@
+﻿cechy,n_neighbors,p,weights,skaler,acc_train,acc_test,f1_macro,t_fit_s,t_pred_s,f1_cv,t_gridsearch_s
+"IBU, Color, ABV, FG (4)",21,1,distance,MinMaxScaler,0.9999,0.6103,0.518,0.1455,0.3403,0.5172,241.5173

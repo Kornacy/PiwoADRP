@@ -1,0 +1,6 @@
+﻿cechy,acc_train,acc_test,f1_macro,t_fit_s,t_pred_s
+wszystkie (11),0.9999,0.594,0.4931,0.253,2.3974
+bez BrewMethod (7),0.9999,0.597,0.4983,0.1669,1.7188
+bez procesowych (5),0.9999,0.6014,0.51,0.1545,0.4672
+"IBU, Color, ABV (3)",0.9999,0.593,0.4955,0.1109,0.2246
+"IBU, Color, ABV, FG (4)",0.9999,0.604,0.5117,0.1457,0.4331

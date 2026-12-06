@@ -1,0 +1,5 @@
+﻿criterion,class_weight,acc_train,acc_test,f1_macro,glebokosc,liscie,t_fit_s,t_pred_s
+gini,brak,0.6662,0.6062,0.5092,10,661,0.3201,0.004
+gini,balanced,0.5942,0.5403,0.4904,10,613,0.3734,0.0049
+entropy,brak,0.6648,0.6064,0.5146,10,892,0.5936,0.0052
+entropy,balanced,0.6001,0.5326,0.4763,10,863,0.6384,0.0065

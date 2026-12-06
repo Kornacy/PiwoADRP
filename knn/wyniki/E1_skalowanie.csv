@@ -1,0 +1,5 @@
+﻿skaler,acc_train,acc_test,f1_macro,t_fit_s,t_pred_s
+brak,0.6614,0.546,0.4363,0.2713,0.4423
+StandardScaler,0.6749,0.5663,0.4651,0.1861,1.0238
+MinMaxScaler,0.6771,0.5657,0.4612,0.2359,0.7633
+RobustScaler,0.6725,0.5565,0.4517,0.2471,0.9744
