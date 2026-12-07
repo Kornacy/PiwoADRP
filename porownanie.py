@@ -127,3 +127,14 @@ for nazwa, m in MODELE.items():
 cvt = pd.DataFrame(wiersze).round(4)
 cvt.to_csv(OUT / "cv_caly_zbior.csv", index=False, encoding="utf-8-sig")
 print("\n=== F1-macro, 5-krotna CV na całym zbiorze ===\n", cvt.to_string(index=False))
+
+# ---------------------------------------------- F1 dla poszczególnych stylów
+# Odczyt raportów klasyfikacji zapisanych przez skrypty poszczególnych metod.
+f1_klas = pd.DataFrame({
+    nazwa: pd.read_csv(BASE / folder / "wyniki" / "raport_klasyfikacji.csv",
+                       encoding="utf-8-sig").set_index("klasa")["f1-score"]
+    for nazwa, folder in [("k-NN", "knn"), ("Drzewo decyzyjne", "drzewo"),
+                          ("Las losowy", "las"), ("XGBoost", "xgb")]})
+f1_klas = f1_klas.loc[list(data["Style"].value_counts().index) + ["macro avg"]].round(4)
+f1_klas.to_csv(OUT / "f1_style.csv", encoding="utf-8-sig")
+print("\n=== F1 dla poszczególnych stylów ===\n", f1_klas.to_string())

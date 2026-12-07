@@ -1,0 +1,14 @@
+﻿klasa,k-NN,Drzewo decyzyjne,Las losowy,XGBoost
+American IPA,0.7424,0.7374,0.7497,0.7528
+American Pale Ale,0.605,0.5995,0.6195,0.6253
+Saison,0.4915,0.4332,0.5154,0.519
+American Light Lager,0.3131,0.3852,0.416,0.4224
+American Amber Ale,0.4716,0.4625,0.4786,0.4768
+Blonde Ale,0.493,0.4462,0.5028,0.4993
+Imperial IPA,0.5118,0.5245,0.5607,0.5581
+American Stout,0.7784,0.7813,0.7883,0.795
+Irish Red Ale,0.5514,0.5071,0.5466,0.5447
+American Brown Ale,0.6151,0.6117,0.6271,0.6352
+Witbier,0.5614,0.5172,0.548,0.5638
+California Common Beer,0.0807,0.0793,0.1423,0.2377
+macro avg,0.518,0.5071,0.5413,0.5525
