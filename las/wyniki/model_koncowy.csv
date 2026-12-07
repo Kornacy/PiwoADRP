@@ -1,0 +1,2 @@
+﻿n_estimators,max_depth,max_features,min_samples_leaf,acc_train,acc_test,f1_macro,t_fit_s,t_pred_s,f1_cv,t_gridsearch_s
+200,15,5,1,0.8594,0.6264,0.5413,2.9659,0.1855,0.543,809.6312

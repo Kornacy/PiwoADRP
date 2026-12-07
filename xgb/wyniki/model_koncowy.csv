@@ -1,0 +1,2 @@
+﻿learning_rate,colsample_bytree,max_depth,n_estimators,acc_train,acc_test,f1_macro,t_fit_s,t_pred_s,f1_cv,t_gridsearch_s
+0.1,1.0,3,400,0.673,0.6318,0.5525,7.1986,0.1968,0.561,215.4193
