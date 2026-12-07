@@ -11,7 +11,7 @@ import numpy as np
 import pandas as pd
 import seaborn as sns
 from sklearn.metrics import (accuracy_score, classification_report,
-                             confusion_matrix, f1_score)
+                             confusion_matrix, f1_score, recall_score)
 from sklearn.model_selection import (GridSearchCV, StratifiedKFold,
                                      train_test_split)
 from sklearn.tree import DecisionTreeClassifier, plot_tree
@@ -119,6 +119,17 @@ for crit in ["gini", "entropy"]:
                                         class_weight=cw, random_state=RS))
         wiersze.append({"criterion": crit, "class_weight": cw or "brak", **r})
 e4 = zapisz(pd.DataFrame(wiersze), "E4_kryterium_wagi")
+
+# czułość poszczególnych stylów bez ważenia i z ważeniem klas (indeks Giniego)
+klasy = y.value_counts().index
+czulosc = {}
+for cw in [None, "balanced"]:
+    m = DecisionTreeClassifier(max_depth=best_depth, class_weight=cw, random_state=RS)
+    m.fit(X_train, y_train)
+    czulosc[cw or "brak"] = recall_score(y_test, m.predict(X_test), labels=klasy,
+                                         average=None)
+zapisz(pd.DataFrame(czulosc, index=klasy).rename_axis("klasa").reset_index(),
+       "E4_czulosc_klas")
 
 # ------------------------------------------- E5: GridSearchCV (5-fold)
 param_grid = {
