@@ -1,0 +1,6 @@
+﻿metoda,acc_train,acc_test,f1_macro,f1_cv_gridsearch,t_fit_s,t_pred_s
+Klasa dominująca (punkt odniesienia),0.3362,0.3362,0.0419,,0.0027,0.0003
+k-NN,0.9999,0.6103,0.518,0.5172,0.0553,0.4533
+Drzewo decyzyjne,0.6454,0.6027,0.5071,0.5127,0.2628,0.0049
+Las losowy,0.8594,0.6264,0.5413,0.543,2.8854,0.2032
+XGBoost,0.673,0.6318,0.5525,0.561,7.7172,0.11

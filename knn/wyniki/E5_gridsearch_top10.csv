@@ -1,0 +1,11 @@
+﻿cechy,skaler,k,weights,p,f1_cv_srednia,f1_cv_odch
+"IBU, Color, ABV, FG (4)",MinMaxScaler,21,distance,1,0.5172,0.0033
+"IBU, Color, ABV, FG (4)",MinMaxScaler,25,distance,1,0.5165,0.0028
+bez procesowych (5),MinMaxScaler,25,distance,1,0.5161,0.0053
+bez procesowych (5),MinMaxScaler,31,distance,1,0.5159,0.0044
+"IBU, Color, ABV, FG (4)",MinMaxScaler,31,distance,1,0.5156,0.0034
+"IBU, Color, ABV, FG (4)",MinMaxScaler,41,distance,1,0.515,0.0026
+"IBU, Color, ABV, FG (4)",StandardScaler,25,distance,1,0.5143,0.006
+"IBU, Color, ABV, FG (4)",StandardScaler,41,distance,1,0.514,0.0053
+bez procesowych (5),MinMaxScaler,21,distance,1,0.5139,0.0041
+bez procesowych (5),MinMaxScaler,41,distance,1,0.5138,0.0037

@@ -1,0 +1,11 @@
+﻿criterion,max_depth,min_samples_leaf,class_weight,f1_cv_srednia,f1_cv_odch,t_fit_s
+gini,10,20,brak,0.5127,0.0111,1.7968
+gini,10,10,brak,0.5091,0.0092,1.7524
+gini,10,50,brak,0.5091,0.0089,1.7562
+gini,10,1,brak,0.509,0.009,1.7873
+gini,12,20,brak,0.5082,0.0121,1.9379
+gini,12,50,brak,0.5082,0.0096,1.7938
+gini,14,50,brak,0.5082,0.0096,1.7928
+gini,brak,50,brak,0.5082,0.0096,1.8551
+gini,10,5,brak,0.5078,0.0074,1.8056
+entropy,10,5,brak,0.5071,0.0078,3.2349

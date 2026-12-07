@@ -1,0 +1,15 @@
+﻿klasa,precision,recall,f1-score,support
+American Amber Ale,0.4707,0.4545,0.4625,407.0
+American Brown Ale,0.6104,0.613,0.6117,230.0
+American IPA,0.6961,0.784,0.7374,2366.0
+American Light Lager,0.7101,0.2643,0.3852,454.0
+American Pale Ale,0.5603,0.6446,0.5995,1514.0
+American Stout,0.7385,0.8294,0.7813,252.0
+Blonde Ale,0.4169,0.48,0.4462,350.0
+California Common Beer,0.4737,0.0433,0.0793,208.0
+Imperial IPA,0.5516,0.5,0.5245,278.0
+Irish Red Ale,0.496,0.5187,0.5071,241.0
+Saison,0.4963,0.3843,0.4332,523.0
+Witbier,0.5067,0.528,0.5172,214.0
+macro avg,0.5606,0.5037,0.5071,7037.0
+weighted avg,0.5998,0.6027,0.587,7037.0

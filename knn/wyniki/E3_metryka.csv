@@ -1,0 +1,4 @@
+﻿metryka,acc_train,acc_test,f1_macro,t_fit_s,t_pred_s
+Manhattan (p=1),0.9999,0.594,0.4931,0.2782,2.5068
+Euklidesowa (p=2),0.9999,0.593,0.4845,0.231,1.4721
+Minkowskiego p=3,0.9999,0.5914,0.4787,0.2456,4.7702

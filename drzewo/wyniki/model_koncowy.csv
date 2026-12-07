@@ -1,0 +1,2 @@
+﻿class_weight,criterion,max_depth,min_samples_leaf,acc_train,acc_test,f1_macro,glebokosc,liscie,t_fit_s,t_pred_s,f1_cv,t_gridsearch_s
+brak,gini,10,20,0.6454,0.6027,0.5071,10,373,0.3948,0.0047,0.5127,144.3508

@@ -1,0 +1,7 @@
+﻿metoda_A,metoda_B,tylko_A_dobrze,tylko_B_dobrze,p_value
+k-NN,Drzewo decyzyjne,503,449,0.0858
+k-NN,Las losowy,255,368,0.0
+k-NN,XGBoost,331,482,0.0
+Drzewo decyzyjne,Las losowy,303,470,0.0
+Drzewo decyzyjne,XGBoost,337,542,0.0
+Las losowy,XGBoost,261,299,0.1178
